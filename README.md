@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, im Srichandana👋
 
-<!--
-**srichandanaerla/srichandanaerla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Azure DevOps Engineer passionate about building scalable, automated cloud infrastructure and deployment pipelines.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔧 Specializing in CI/CD pipeline automation using Azure DevOps
+- ☁️ Working with Microsoft Azure (AKS, ACR, VMs, Networking)
+- 📦 Containerization using Docker & Kubernetes
+- 🏗️ Infrastructure as Code using Terraform
+- 📊 Learning monitoring & observability tools (Prometheus, Grafana)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Azure DevOps | GitHub Actions
+- Docker | Kubernetes (AKS)
+- Terraform | ARM Templates
+- Linux | Bash Scripting
+- Git | YAML
+
+## 📌 Current Focus
+- Building end-to-end CI/CD pipelines
+- Deploying microservices on Kubernetes
+- Improving automation & DevOps best practices
+
+## 📂 Featured Projects
+- 🚀 CI/CD Pipeline with Azure DevOps & AKS
+- ☁️ Terraform Azure Infrastructure Setup
+- 📊 Kubernetes Monitoring with Grafana
